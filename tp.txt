@@ -1,1 +1,5 @@
-hamzahamza
+<<<<<<< HEAD
+une partie de code source est sur la branche master
+=======
+branch_exam_12 est la branche de code source
+>>>>>>> tp
